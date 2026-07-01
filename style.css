@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Copa do Mundo - Notícia</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+}
+
+header {
+    background: green;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+main {
+    background: white;
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+img {
+    width: 400px;
+    max-width: 100%;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.fotos {
+    text-align: center;
+}
+
+p {
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.6;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>FIFA anuncia estádio flutuante para a final da Copa do Mundo</h1>
+    <h2>Nova tecnologia teria criado um campo acima do mar para surpreender torcedores.</h2>
+</header>
+
+<main>
+
+<div class="fotos">
+    <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800" alt="Estádio de futebol">
+
+    <img src="https://images.unsplash.com/photo-1526232761682-d26e03ac148e?w=800" alt="Torcida de futebol">
+</div>
+
+<p>
+A FIFA teria anunciado uma novidade nunca vista na história da Copa do Mundo: a criação de um estádio flutuante para receber a grande final do campeonato. Segundo a informação inventada, a arena seria construída sobre o mar e teria tecnologia capaz de movimentar o campo durante a partida.
+</p>
+
+<p>
+A suposta mudança teria causado surpresa entre jogadores e torcedores de todo o mundo. A notícia afirmaria que milhares de pessoas já estariam preparando uma experiência diferente para acompanhar o evento, com novas formas de assistir aos jogos.
+</p>
+
+<p>
+Apesar da grande repercussão, essa informação é totalmente fictícia e foi criada apenas como exemplo de uma notícia falsa. A FIFA não anunciou nenhum estádio flutuante e a Copa do Mundo continua seguindo as regras oficiais do futebol.
+</p>
+
+</main>
+
+</body>
+</html>
